@@ -1,0 +1,17 @@
+{
+  "name": "incident-backend",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5",
+    "cors": "^2",
+    "dotenv": "^16",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "nodemon": "^3",
+    "prisma": "^5"
+  }
+}
